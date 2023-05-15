@@ -36,9 +36,9 @@
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-## Products
+# Posts
 
-### Create Product
+## Create Post
 
 * As a logged in user, I want to be able to be able to add products to my shop.
     * Product creation will require:
@@ -48,7 +48,7 @@
         * Preview image
     * After creation, user should be redirected to their shop page with new product added.
 
-### Viewing Product
+## Get Post
 
 * As a user, logged in or not logged in, I should be able to see a preview of a product on the landing page. Once clicked, I should be redirected to that individual product's page.
     * Individual product page, if not logged in, should show:
@@ -58,14 +58,14 @@
     * Individual product page, when logged in, should show same as not logged in but allow product to be added to user's cart and add review option(if not already reviewed).
     * If user is owner of product, show an extra button to redirect user to their shop's page to manage products if desired.
 
-### Updating Product
+## Update Post
 
 * As the product owner, all product updates must be done on the owner shop page.
     * Owner shop page will show all products and have an update button on each product.
         * When update is clicked, user will be redirected to edit product form with all fields pre-filled in with current product info.
     * On save of new info, user will be redirected to individual product page with updated information.
         
-### Delete Product
+## Delete Post
 
 * As the product owner, all product delete request must be done on the owner shop page.
     * Owner shop page will show all products and have an delete button on each product.
