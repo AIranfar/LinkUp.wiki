@@ -28,6 +28,11 @@
 * Likes can only be made by a logged in user
 * Users can remove their own likes only
 
+## User Profile
+
+* Each User will have a unique user profile
+* Each User can edit their own user profile
+
 ## Theme
 
 * Will be able to switch between light mode and dark mode
