@@ -40,35 +40,56 @@
 
 ## Create Post
 
-* As a logged in user, I want to be able to be able to add products to my shop.
-    * Product creation will require:
-        * Product name
-        * Description
-        * Price
-        * Preview image
-    * After creation, user should be redirected to their shop page with new product added.
+* As a logged in user, I want to be able to be able to add new posts.
+    * Post creation will require:
+        * Post Content
+        * Image (if applicable)
+        * Post time and date
 
 ## Get Post
 
-* As a user, logged in or not logged in, I should be able to see a preview of a product on the landing page. Once clicked, I should be redirected to that individual product's page.
-    * Individual product page, if not logged in, should show:
-        * Product details including name, description, price, image(s), and owner of product.
-        * Reviews(newest first)
-        * Add to cart option that when clicked should prompt user to login/signup.
-    * Individual product page, when logged in, should show same as not logged in but allow product to be added to user's cart and add review option(if not already reviewed).
-    * If user is owner of product, show an extra button to redirect user to their shop's page to manage products if desired.
+* As a logged in user, I want to be able to get all posts that I have created
+    * Each users profile should show:
+        * list of all posts newest first
+        * number of likes of each post
+        * Time and date of each post
 
 ## Update Post
 
-* As the product owner, all product updates must be done on the owner shop page.
-    * Owner shop page will show all products and have an update button on each product.
-        * When update is clicked, user will be redirected to edit product form with all fields pre-filled in with current product info.
-    * On save of new info, user will be redirected to individual product page with updated information.
+* As a logged in user, I want to be able to edit my posts
+    * I would click on the edit post button
+        * I can edit the content of the post
         
 ## Delete Post
 
-* As the product owner, all product delete request must be done on the owner shop page.
-    * Owner shop page will show all products and have an delete button on each product.
-        * When delete button is clicked, a confirm window will pop up asking user if they are sure they want to delete.
-        * If no is clicked, closes window and nothing is deleted.
-    * Once deleted, owner will be redirected to owner shop page and deleted product will not be shown anymore.
+* As a logged in user, I want to be able to remove any unwanted posts
+    * I would click on the delete post button
+        * A confirm delete modal would open up
+
+# Comments
+
+## Create Comment
+
+* As a logged in user, I want to be able to be able to add new comments on other peoples posts or my own
+    * Comment creation will require:
+        * Comment Content
+        * Comment time and date
+
+## Get Comment
+
+* As a logged in user, I want to be able to get all comments on a specific post
+    * Each post should show:
+        * list of all comments newest first
+        * Time and date of each comment
+
+## Update Comment
+
+* As a logged in user, I want to be able to edit my comments that I have left on posts
+    * I would click on the edit comment button
+        * I can edit the content of the comment
+        
+## Delete Comment
+
+* As a logged in user, I want to be able to remove any unwanted comments
+    * I would click on the delete comment button
+        * A confirm delete modal would open up
