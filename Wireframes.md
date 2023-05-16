@@ -2,4 +2,8 @@
 
 <br />
 
+![Screenshot 2023-05-15 at 10 33 17 PM](https://github.com/AIranfar/LinkUp/assets/110505182/d202242d-51fa-46cd-8278-9d04050db07b)
+
+<br /> 
+
 ![Screenshot 2023-05-15 at 10 14 52 PM](https://github.com/AIranfar/LinkUp/assets/110505182/14185a59-b197-4fa4-9919-dd80f801013e)
